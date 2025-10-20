@@ -1,18 +1,23 @@
 # Python
-env/
-venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+*.sqlite3
 db.sqlite3
 
-# Django env files
-backend/.env
-frontend/.env
+# Virtualenv
+env/
 
-# Node/React
+# Django env
+backend/.env
+
+# Frontend
 frontend/node_modules/
+frontend/.env
 frontend/dist/
 
-# OS/editor
+# IDE/OS
+.vscode/
 .DS_Store
 Thumbs.db
